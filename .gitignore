@@ -1,0 +1,7 @@
+# build output
+dist/
+# local test pages and harness
+_*
+# the music as supplied; music.mp4 is the same file under the name the hosts serve
+music.m4a
+.DS_Store
